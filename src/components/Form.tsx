@@ -110,7 +110,7 @@ function Form() {
             )}
             <div className='flex justify-center items-center flex-col gap-[5dvh]  max-[560px]:justify-start md:gap-[6dvh] pt-[7.5dvh] max-w-[90%] md:max-w-[80%] lg:max-w-[989px] mx-auto'>
                 <div className='flex flex-col justify-center items-center font-tajawal'>
-                    <h3 dir='rtl' className='text-2xl min-[400px]:text-3xl min-[560px]:text-[clamp(3.5dvh,5.5vh,3rem)] font-bold text-center leading-16'>حظك معنا لتدريب دفعة V.9</h3>
+                    <h3 dir='rtl' className='text-2xl min-[400px]:text-3xl min-[560px]:text-[clamp(3.5dvh,5.5vh,3rem)] font-bold text-center leading-16'>حظك معنا لتدريب دفعة V.10</h3>
                     <p dir='rtl' className='text-center text-[12px] min-[400px]:text-[20px] min-[560px]:text-[clamp(1rem,4dvh,2rem)] leading-[21px] min-[400px]:leading-10 min-[560px]:leading-14'>
                         لتجنب محاولات الغش ولتسجيل بياناتكم لدينا وتسهيل عملية التسجيل لاحقاً
                         {BreakParagraph ? <br /> : ' '}
